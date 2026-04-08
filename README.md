@@ -1,11 +1,3 @@
----
-title: Tamper Detector
-emoji: 🕵️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-pinned: false
----
 # Law Enforcement Digital Evidence Tamper Detector 🕵️‍♂️🔍
 
 A comprehensive web-based application designed for law enforcement agencies to analyze digital image evidence and detect potential tampering or forgery. The application utilizes a suite of advanced forensic techniques and cryptographic hashing to ensure the integrity and authenticity of digital evidence.
